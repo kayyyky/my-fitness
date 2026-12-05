@@ -1,0 +1,11 @@
+# Vault local do Obsidian
+/.obsidian/
+/My Fitness - Plano de Desenvolvimento v1.0.md
+/Wireframes e Tokens Visuais - My Fitness v1.0.md
+
+# Backups e configurações locais
+backups/
+my-fitness-backup-*.json
+.env
+.env.*
+!.env.example

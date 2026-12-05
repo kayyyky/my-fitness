@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Cores semânticas — My Fitness v1.0 */
+  --color-bg: #101015;
+  --color-surface: #1b1924;
+  --color-surface-elevated: #242130;
+  --color-border: #34303d;
+  --color-primary: #a78bfa;
+  --color-primary-hover: #c4b5fd;
+  --color-primary-soft: rgba(167, 139, 250, 0.14);
+  --color-on-primary: #101015;
+  --color-text: #f5f3ff;
+  --color-muted: #a1a1aa;
+  --color-success: #65d6a3;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+
+  /* Tipografia nativa (zero CDN) */
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI',
+    Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+
+  /* Raios e espaçamentos */
+  --radius-card: 1rem;
+  --radius-control: 0.75rem;
+}
+
+:root {
+  color-scheme: dark;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bottom-nav-height: 4rem;
+  --touch-min: 2.75rem;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  #root {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    min-height: var(--touch-min);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-pt {
+  padding-top: calc(1rem + var(--safe-top));
+}
+
+.safe-pb-nav {
+  padding-bottom: calc(var(--bottom-nav-height) + var(--safe-bottom) + 1rem);
+}
